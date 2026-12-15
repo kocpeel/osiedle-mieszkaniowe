@@ -1,0 +1,149 @@
+/* Architectural drawings: apartment plans, floor plans, elevations, map and charts.
+   Line weights follow drawing conventions: thick cut walls, thin furniture and annotations. */
+
+/* ---------- Apartment plan ---------- */
+.ap { display: block; width: 100%; height: auto; font-family: var(--sans); overflow: visible; }
+.ap-room { fill: #f9f6f0; }
+.ap-room--hall, .ap-room--store { fill: #f7f3ec; }
+.ap-room--bath, .ap-room--wc { fill: #eef0ee; }
+.ap-room--living, .ap-room--bed { fill: #f4ede1; }
+.pat-wood-bg { fill: #f4ece0; }
+.pat-wood { fill: none; stroke: #e6dccb; stroke-width: 0.012; }
+.pat-tile-bg { fill: #eff1ef; }
+.pat-tile { fill: none; stroke: #d9dedb; stroke-width: 0.012; }
+.pat-deck-bg { fill: #efe8da; }
+.pat-deck { fill: none; stroke: #ddd0b8; stroke-width: 0.014; }
+.ap-out { fill: #efe8da; }
+.ap-out--ogrodek { fill: #e4ebdc; }
+.ap-hedge { fill: none; stroke: #93a986; stroke-width: 0.05; stroke-dasharray: 0.14 0.1; }
+.ap-shrub { fill: #d3dfc8; stroke: #93a986; stroke-width: 0.022; }
+.ap-rail { fill: none; stroke: #8c877d; stroke-width: 0.035; }
+.fu { fill: #fffdfa; stroke: #8f8a80; stroke-width: 0.022; }
+.fu-soft { fill: #f5f2ec; stroke: #a7a399; stroke-width: 0.018; }
+.fu-line { fill: none; stroke: #a7a399; stroke-width: 0.016; }
+.ap-wall-in { fill: none; stroke: #262a27; stroke-width: 0.1; }
+.ap-wall-out { fill: none; stroke: #1b1f1c; stroke-width: 0.24; }
+.ap-gap { fill: #fbf9f4; }
+.ap-door { stroke: #262a27; stroke-width: 0.035; stroke-linecap: round; }
+.ap-swing { fill: none; stroke: #8f8a80; stroke-width: 0.014; stroke-dasharray: 0.07 0.05; }
+.ap-door-panel { fill: #fffdfa; stroke: #262a27; stroke-width: 0.018; }
+.ap-frame { stroke: #262a27; stroke-width: 0.022; }
+.ap-glass { stroke: #7f9aa1; stroke-width: 0.035; }
+.ap-label { fill: var(--ink); text-anchor: middle; font-weight: 600; paint-order: stroke; stroke: rgba(250, 247, 241, 0.95); stroke-width: 0.16; stroke-linejoin: round; }
+.ap-label--out { fill: #4d524d; }
+.ap-area { fill: #5a5f59; font-family: var(--mono); font-weight: 400; }
+.ap-dim line { stroke: #8f8a80; stroke-width: 0.018; }
+.ap-dim-text { fill: #5a5f59; font-family: var(--mono); text-anchor: middle; }
+.ap--mini .ap-room--living, .ap--mini .ap-room--bed { fill: #f1e9db; }
+.ap--mini .ap-wall-in { stroke-width: 0.12; }
+.ap--mini .ap-wall-out { stroke-width: 0.3; }
+.ap--mini .ap-swing { stroke-dasharray: none; stroke: #b0aba1; stroke-width: 0.03; }
+.ap--mini .fu, .ap--mini .fu-soft { fill: #fbf9f5; stroke: #b7b2a8; stroke-width: 0.03; }
+.ap--mini .fu-line { stroke: #c4bfb5; stroke-width: 0.025; }
+.ap--mini .ap-rail { stroke-width: 0.05; }
+
+/* ---------- Floor plan ---------- */
+.fp { display: block; width: 100%; height: auto; font-family: var(--sans); }
+.fp-below { fill: none; stroke: #a39d91; stroke-width: 0.06; stroke-dasharray: 0.4 0.3; }
+.fp-corridor { fill: #ece7dd; }
+.fp-core { fill: #e4ded2; stroke: #2a2e2b; stroke-width: 0.12; }
+.fp-stair-box { fill: #efeae1; stroke: #6f6b63; stroke-width: 0.04; }
+.fp-tread { stroke: #8b867c; stroke-width: 0.03; }
+.fp-stair-line { stroke: #6f6b63; stroke-width: 0.04; }
+.fp-lift { fill: #f4f0e8; stroke: #2a2e2b; stroke-width: 0.06; }
+.fp-lift-x { fill: none; stroke: #8b867c; stroke-width: 0.03; }
+.fp-small, .fp-aux-text, .fp-meta, .fp-number, .fp-context, .fp-scale-text { text-anchor: middle; }
+.fp-small { fill: #5a5f59; font-family: var(--mono); }
+.fp-hall { fill: #f1ece2; stroke: #2a2e2b; stroke-width: 0.12; }
+.fp-entry-arrow { fill: none; stroke: var(--green); stroke-width: 0.12; stroke-linecap: round; stroke-linejoin: round; }
+.fp-service { fill: #ece6da; stroke: #2a2e2b; stroke-width: 0.12; }
+.fp-hatch-line { stroke: #d2c8b6; stroke-width: 0.06; }
+.fp-aux { fill: #efeae0; stroke: #2a2e2b; stroke-width: 0.12; }
+.fp-aux-text { fill: #4d524d; font-weight: 600; }
+.fp-room { fill: #fbf9f5; }
+.fp-room--bath, .fp-room--wc { fill: #eff1ef; }
+.fp-wall { fill: none; stroke: #615d56; stroke-width: 0.06; }
+.fp-window-gap { fill: #f6f3ed; }
+.fp-window { stroke: #6f8d95; stroke-width: 0.09; }
+.fp-tag { fill: rgba(255, 253, 248, 0.94); stroke: rgba(42, 46, 43, 0.28); stroke-width: 0.04; }
+.fp-unit.is-sprzedane .fp-tag { fill: rgba(250, 248, 243, 0.9); }
+.fp-out { fill: #f1ebdf; stroke: #a39d91; stroke-width: 0.05; }
+.fp-out--ogrodek { fill: #e3eadb; stroke: #9db191; }
+.fp-unit-outline { fill: none; stroke: #2a2e2b; stroke-width: 0.16; }
+.fp-outline { fill: none; stroke: #1b1f1c; stroke-width: 0.32; }
+.fp-status { fill: var(--free-fill); transition: fill-opacity 0.15s ease; fill-opacity: 1; }
+.fp-unit.is-rezerwacja .fp-status { fill: var(--hold-fill); }
+.fp-unit.is-sprzedane .fp-status { fill: url(#fp-sold); }
+.fp-sold-line { stroke: #b9b3a8; stroke-width: 0.07; }
+.fp-number { fill: var(--ink); font-family: var(--mono); font-weight: 500; }
+.fp-number--service { fill: #4d524d; }
+.fp-meta { fill: #3f443f; font-weight: 600; }
+.fp-meta--area { font-family: var(--mono); font-weight: 400; }
+.fp-unit.is-sprzedane .fp-number, .fp-unit.is-sprzedane .fp-meta { fill: #6f6b63; }
+.fp-unit { cursor: pointer; outline: none; }
+.fp-unit:hover .fp-status, .fp-unit.is-active .fp-status { fill: var(--free-strong); }
+.fp-unit.is-rezerwacja:hover .fp-status, .fp-unit.is-rezerwacja.is-active .fp-status { fill: var(--hold-strong); }
+.fp-unit.is-sprzedane:hover .fp-status, .fp-unit.is-sprzedane.is-active .fp-status { fill: rgba(120, 116, 108, 0.28); }
+.fp-unit:focus-visible .fp-unit-outline { stroke: var(--focus); stroke-width: 0.34; }
+.fp-unit:hover .fp-unit-outline, .fp-unit.is-active .fp-unit-outline { stroke-width: 0.26; }
+.fp-context { fill: #6b6f68; font-family: var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.fp-north-ring { fill: none; stroke: #6b6f68; stroke-width: 0.05; }
+.fp-north-arrow { fill: var(--ink); }
+.fp-north-text { fill: var(--ink); font-family: var(--mono); text-anchor: middle; font-weight: 500; }
+.fp-scale-dark { fill: var(--ink); }
+.fp-scale-light { fill: #fff; stroke: var(--ink); stroke-width: 0.04; }
+.fp-scale-text { fill: #5a5f59; font-family: var(--mono); }
+
+/* ---------- Elevations ---------- */
+.el { display: block; width: 100%; height: auto; font-family: var(--sans); overflow: hidden; }
+.el-earth { stroke: none; }
+.el-earth-line { stroke: #d6ccba; stroke-width: 0.05; }
+.el-garage { fill: rgba(247, 244, 238, 0.82); stroke: #8f887b; stroke-width: 0.07; stroke-dasharray: 0.45 0.3; }
+.el-garage-text { fill: #6b6f68; font-family: var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.el-ground { stroke: #1b1f1c; stroke-width: 0.16; }
+.el-brick { fill: #a8806c; }
+.el-brick-courses { stroke: none; }
+.el-course-line { fill: none; stroke: #8f6a58; stroke-width: 0.03; }
+.el-render { fill: #f2ece1; }
+.el-metal { fill: #545a56; }
+.el-seam-line { stroke: #474d49; stroke-width: 0.05; }
+.el-slab { fill: #e2d9c9; }
+.el-cornice { fill: #d8cebd; }
+.el-coping { fill: #3c413e; }
+.el-plinth { fill: #7f5d4e; }
+.el-outline { fill: none; stroke: #1b1f1c; stroke-width: 0.11; stroke-linejoin: miter; }
+.el-glass { fill: #cdd8d8; }
+.el-metal ~ .el-glass { fill: #c7d2d3; }
+.el-frame { fill: none; stroke: #2f3431; stroke-width: 0.07; }
+.el-mullion { stroke: #2f3431; stroke-width: 0.045; }
+.el-mullion--soft { stroke: #55605d; stroke-width: 0.035; }
+.el-reflection { stroke: #ffffff; stroke-width: 0.05; opacity: 0.55; }
+.el-sill { fill: #3c413e; }
+.el-balcony-slab { fill: #e9e2d5; stroke: #5b5f5b; stroke-width: 0.04; }
+.el-rail-glass { fill: rgba(176, 197, 198, 0.42); }
+.el-rail-top { stroke: #2f3431; stroke-width: 0.06; }
+.el-rail-post { stroke: #2f3431; stroke-width: 0.04; }
+.el-canopy { fill: #3c413e; }
+.el-sign { fill: #fff; font-family: var(--mono); text-anchor: middle; }
+.el-shrub { fill: #c7d4b8; stroke: #7f9572; stroke-width: 0.04; }
+.el-crown { fill: rgba(200, 213, 186, 0.52); stroke: #7f9572; stroke-width: 0.05; }
+.el-trunk { fill: none; stroke: #7a6f60; stroke-width: 0.09; stroke-linecap: round; }
+.el-back .el-crown { fill: rgba(206, 216, 194, 0.65); }
+.el-person { fill: #6f7470; opacity: 0.75; }
+.el-chimney { fill: #c9a593; stroke: #86604f; stroke-width: 0.06; }
+.el-chimney-courses { stroke: none; opacity: 0.8; }
+.el-chimney-band { fill: #ad8471; }
+.el-chimney-plinth { fill: #ad8471; stroke: #86604f; stroke-width: 0.05; }
+.el-level-mark { fill: var(--ink); }
+.el-level-line { stroke: #8f887b; stroke-width: 0.04; }
+.el-level-text { fill: #4d524d; font-family: var(--mono); text-anchor: end; }
+.el-floor-name { fill: #4d524d; font-family: var(--mono); text-anchor: middle; font-weight: 500; }
+.el-name { fill: var(--ink); font-family: var(--serif); text-anchor: middle; }
+.el-name-sub { fill: #5a5f59; font-family: var(--mono); text-anchor: middle; letter-spacing: 0.08em; }
+.el-floor { cursor: pointer; outline: none; }
+.el-band { fill: rgba(31, 59, 49, 0); stroke: transparent; stroke-width: 0.12; transition: fill 0.18s ease, stroke 0.18s ease; }
+.el-floor:hover .el-band, .el-floor.is-hover .el-band { fill: rgba(31, 59, 49, 0.2); stroke: rgba(31, 59, 49, 0.9); }
+.el-floor.is-selected .el-band { fill: rgba(31, 59, 49, 0.3); stroke: var(--green); stroke-width: 0.18; }
+.el-floor:focus-visible .el-band { fill: rgba(31, 59, 49, 0.2); stroke: var(--focus); stroke-width: 0.3; }
+.el-floor[data-free="0"]:not(.el-floor--services):hover .el-band { fill: rgba(80, 80, 80, 0.14); stroke: rgba(60, 60, 60, 0.6); }
+.fp-glazing { pointer-events: none; }

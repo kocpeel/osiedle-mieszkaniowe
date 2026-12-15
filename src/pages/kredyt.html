@@ -1,0 +1,88 @@
+---
+title: Kalkulator kredytu hipotecznego | Kwartał Lniany
+description: Oblicz orientacyjną ratę kredytu na mieszkanie w Kwartale Lnianym. Raty równe, własny wkład, okres i oprocentowanie, harmonogram roczny.
+page: kredyt
+script: kredyt
+nav: kredyt
+---
+<header class="page-head">
+  <div class="wrap page-head-grid">
+    <div>
+      <p class="eyebrow">Finansowanie</p>
+      <h1>Kalkulator kredytu</h1>
+    </div>
+    <p class="page-lead">Wybierz mieszkanie z oferty albo wpisz własną kwotę. Kalkulator liczy ratę równą, kwotę kredytu i odsetki za cały okres spłaty.</p>
+  </div>
+</header>
+
+<section class="section section--tight" aria-label="Kalkulator">
+  <div class="wrap calc">
+    <form class="calc-form form" data-calc>
+      <div class="field">
+        <label for="k-mieszkanie">Mieszkanie</label>
+        <select id="k-mieszkanie" name="mieszkanie" data-calc-unit>
+          <option value="">własna kwota</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="k-cena">Cena mieszkania z dodatkami, zł</label>
+        <input id="k-cena" name="cena" type="text" inputmode="numeric" value="500 000" data-calc-price>
+        <p class="field-hint">Możesz doliczyć miejsce postojowe lub komórkę.</p>
+      </div>
+      <div class="field">
+        <div class="field-split"><label for="k-wklad">Wkład własny, zł</label><output class="field-output" data-calc-down-share for="k-wklad k-wklad-proc">20%</output></div>
+        <input id="k-wklad" name="wklad" type="text" inputmode="numeric" value="100 000" data-calc-down>
+        <input id="k-wklad-proc" type="range" min="0" max="80" step="1" value="20" data-calc-down-range aria-label="Wkład własny w procentach ceny">
+      </div>
+      <div class="field">
+        <div class="field-split"><label for="k-okres">Okres spłaty, lata</label><output class="field-output" data-calc-years-out for="k-okres">30 lat</output></div>
+        <input id="k-okres" name="okres" type="range" min="5" max="35" step="1" value="30" data-calc-years>
+      </div>
+      <div class="field">
+        <label for="k-oprocentowanie">Oprocentowanie roczne, %</label>
+        <input id="k-oprocentowanie" name="oprocentowanie" type="text" inputmode="decimal" value="6,9" data-calc-rate>
+        <p class="field-hint">Suma stopy referencyjnej i marży banku. Domyślnie 6,9%.</p>
+      </div>
+      <p class="field-error" data-calc-error role="alert"></p>
+    </form>
+
+    <div class="calc-result" aria-live="polite">
+      <p class="calc-label">Rata miesięczna</p>
+      <p class="calc-payment" data-calc-payment>—</p>
+      <dl class="calc-facts">
+        <div><dt>Kwota kredytu</dt><dd data-calc-loan>—</dd></div>
+        <div><dt>Odsetki za cały okres</dt><dd data-calc-interest>—</dd></div>
+        <div><dt>Do spłaty łącznie</dt><dd data-calc-total>—</dd></div>
+        <div><dt>Liczba rat</dt><dd data-calc-months>—</dd></div>
+      </dl>
+      <div class="calc-split" aria-hidden="true"><span class="calc-split-capital" data-calc-bar-capital></span><span class="calc-split-interest" data-calc-bar-interest></span></div>
+      <p class="calc-split-legend"><span><span class="swatch swatch--capital"></span>kapitał</span><span><span class="swatch swatch--interest"></span>odsetki</span></p>
+      <p class="calc-note" data-calc-note></p>
+      <p class="calc-disclaimer">Wyliczenie orientacyjne dla rat równych i stałego oprocentowania. Nie uwzględnia prowizji, ubezpieczeń ani zmian stóp procentowych i nie jest ofertą banku.</p>
+      <details class="calc-schedule">
+        <summary>Harmonogram roczny</summary>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Harmonogram roczny">
+          <table class="data-table"><thead><tr><th scope="col">Rok</th><th scope="col" class="num">Kapitał</th><th scope="col" class="num">Odsetki</th><th scope="col" class="num">Zostaje do spłaty</th></tr></thead><tbody data-calc-schedule></tbody></table>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" aria-labelledby="wplaty-tytul">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Harmonogram wpłat</p>
+        <h2 id="wplaty-tytul">Płacisz w transzach, razem z postępem budowy</h2>
+      </div>
+      <p>Wpłaty trafiają na mieszkaniowy rachunek powierniczy. Bank wypłaca je deweloperowi dopiero po sprawdzeniu, że zakończył się kolejny etap budowy.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Rezerwacja</h3><p>Opłata 5 000 zł, zaliczana na poczet ceny. Rezerwacja trwa 14 dni.</p></li>
+      <li><h3>Umowa deweloperska</h3><p>U notariusza. Przy umowie płacisz 10% ceny z wkładu własnego.</p></li>
+      <li><h3>Transze z kredytu</h3><p>Trzy wpłaty po 25%, 25% i 30% ceny, po zakończeniu kolejnych etapów.</p></li>
+      <li><h3>Odbiór i akt notarialny</h3><p>Ostatnie 10% po odbiorze mieszkania, potem przeniesienie własności.</p></li>
+    </ol>
+  </div>
+</section>

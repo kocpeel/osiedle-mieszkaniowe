@@ -1,0 +1,148 @@
+---
+title: Karta mieszkania | Kwartał Lniany
+description: Rzut mieszkania z metrażami pomieszczeń, ekspozycja, cena z miejscem postojowym i komórką, historia ceny i zapytanie do biura sprzedaży.
+page: mieszkanie
+script: mieszkanie
+nav: mieszkania
+sitemap: false
+---
+<div class="unit-missing wrap" data-unit-missing hidden>
+  <p class="eyebrow">Karta mieszkania</p>
+  <h1 data-missing-title>Nie znaleźliśmy tego mieszkania</h1>
+  <p data-missing-text>Sprawdź numer lokalu. Ma postać budynek, piętro i numer, na przykład A-3-07.</p>
+  <p><a class="button" href="mieszkania.html#wyszukiwarka">Przejdź do wyszukiwarki</a></p>
+</div>
+<noscript><div class="wrap notice">Karta mieszkania wymaga JavaScriptu. Ceny wszystkich lokali są na stronie <a href="ceny.html">Ceny</a>.</div></noscript>
+
+<article class="unit" data-unit hidden>
+  <header class="unit-head">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Okruszki">
+        <ol>
+          <li><a href="mieszkania.html">Mieszkania</a></li>
+          <li><a href="mieszkania.html" data-f="floor-link">Piętro</a></li>
+          <li><span aria-current="page" data-f="id"></span></li>
+        </ol>
+      </nav>
+      <div class="unit-title-row">
+        <div>
+          <p class="eyebrow" data-f="place"></p>
+          <h1 class="unit-title">Mieszkanie <span data-f="id"></span></h1>
+          <p class="unit-subtitle" data-f="summary"></p>
+        </div>
+        <div class="unit-tools">
+          <button type="button" class="tool-button" data-action="favorite" aria-pressed="false" data-f="favorite"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg><span>Ulubione</span></button>
+          <button type="button" class="tool-button" data-action="compare" aria-pressed="false" data-f="compare"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg><span>Porównaj</span></button>
+          <button type="button" class="tool-button" data-print><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg><span>Karta PDF</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap unit-layout">
+    <div class="unit-main">
+      <figure class="unit-plan">
+        <div class="unit-plan-drawing" data-plan></div>
+        <figcaption>Rzut mieszkania, wymiary w metrach. Układ mebli jest przykładowy, a powierzchnie mogą się zmienić o kilka procent po obmiarze powykonawczym.</figcaption>
+      </figure>
+
+      <div class="unit-specs">
+        <section class="unit-rooms" aria-labelledby="pomieszczenia-tytul">
+          <h2 id="pomieszczenia-tytul" class="block-title">Pomieszczenia</h2>
+          <table class="rooms-table" data-rooms></table>
+        </section>
+        <section class="unit-orientation" aria-labelledby="ekspozycja-tytul">
+          <h2 id="ekspozycja-tytul" class="block-title">Ekspozycja</h2>
+          <div class="compass-wrap" data-compass></div>
+          <p data-f="exposure"></p>
+        </section>
+      </div>
+
+      <section class="unit-history" aria-labelledby="historia-tytul">
+        <h2 id="historia-tytul" class="block-title">Historia ceny</h2>
+        <div class="chart-wrap" data-chart></div>
+        <div class="history-wrap"><table class="data-table history-table" data-history></table></div>
+      </section>
+
+      <section class="unit-location" aria-labelledby="polozenie-tytul">
+        <h2 id="polozenie-tytul" class="block-title">Położenie na piętrze</h2>
+        <div class="unit-floorplan" data-floorplan></div>
+      </section>
+    </div>
+
+    <aside class="unit-aside" aria-label="Cena i dodatki">
+      <div class="price-box" data-price-box>
+        <p class="price-box-status" data-f="status"></p>
+        <p class="price-box-price" data-f="price"></p>
+        <p class="price-box-meta" data-f="price-meta"></p>
+        <form class="extras" data-extras>
+          <fieldset class="extras-group">
+            <legend>Miejsce postojowe</legend>
+            <div data-extras-parking></div>
+          </fieldset>
+          <fieldset class="extras-group">
+            <legend>Komórka lokatorska</legend>
+            <div data-extras-storage></div>
+          </fieldset>
+        </form>
+        <dl class="price-sum" data-sum></dl>
+        <div class="price-box-actions">
+          <a class="button" href="#zapytanie">Zapytaj o to mieszkanie</a>
+          <a class="button button--ghost" href="kredyt.html" data-f="loan-link">Oblicz ratę kredytu</a>
+        </div>
+        <p class="price-box-note">Ceny ofertowe brutto według cennika obowiązującego od <span data-f="since"></span>. Dane aktualne na {{gen:data-date}}.</p>
+      </div>
+    </aside>
+  </div>
+
+  <section class="section unit-inquiry" id="zapytanie" aria-labelledby="zapytanie-tytul">
+    <div class="wrap inquiry-grid">
+      <div>
+        <p class="eyebrow">Zapytanie</p>
+        <h2 id="zapytanie-tytul">Zapytaj o mieszkanie <span data-f="id"></span></h2>
+        <p>Odpowiadamy w ciągu jednego dnia roboczego. Możemy wysłać rzut w PDF, harmonogram wpłat i wzór umowy deweloperskiej.</p>
+      </div>
+      <form class="form" data-inquiry novalidate>
+        <input type="hidden" name="mieszkanie" data-f="inquiry-id">
+        <div class="form-row">
+          <div class="field">
+            <label for="z-imie">Imię i nazwisko</label>
+            <input id="z-imie" name="imie" type="text" autocomplete="name" required>
+            <p class="field-error" id="z-imie-blad"></p>
+          </div>
+          <div class="field">
+            <label for="z-email">E-mail</label>
+            <input id="z-email" name="email" type="email" autocomplete="email" required>
+            <p class="field-error" id="z-email-blad"></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="z-telefon">Telefon <span class="optional">(opcjonalnie)</span></label>
+          <input id="z-telefon" name="telefon" type="tel" autocomplete="tel" data-rule="phone">
+          <p class="field-error" id="z-telefon-blad"></p>
+        </div>
+        <div class="field">
+          <label for="z-wiadomosc">Wiadomość</label>
+          <textarea id="z-wiadomosc" name="wiadomosc" rows="4" data-f="inquiry-message"></textarea>
+        </div>
+        <label class="check check--consent" for="z-zgoda"><input id="z-zgoda" name="zgoda" type="checkbox" required><span>Zgadzam się na kontakt w sprawie tego mieszkania. Dane służą tylko do odpowiedzi na zapytanie.</span></label>
+        <p class="field-error" id="z-zgoda-blad"></p>
+        <button type="submit" class="button">Wyślij zapytanie</button>
+        <p class="form-note">To projekt demonstracyjny, formularz niczego nie wysyła.</p>
+      </form>
+      <div class="form-success" data-inquiry-success hidden tabindex="-1"></div>
+    </div>
+  </section>
+
+  <section class="section unit-similar" aria-labelledby="podobne-tytul">
+    <div class="wrap">
+      <h2 id="podobne-tytul">Podobne wolne mieszkania</h2>
+      <div class="card-grid card-grid--3" data-similar></div>
+    </div>
+  </section>
+
+  <footer class="print-only print-footer">
+    <p>Kwartał Lniany · Wątek Development · biuro sprzedaży: ul. Przykładowa 14, 90-000 Łódź, +48 42 000 00 00, sprzedaz@example.com</p>
+    <p>Karta wygenerowana ze strony <span data-f="url"></span>. Projekt demonstracyjny z fikcyjnymi danymi.</p>
+  </footer>
+</article>

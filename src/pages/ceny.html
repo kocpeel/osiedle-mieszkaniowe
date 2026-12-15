@@ -1,0 +1,86 @@
+---
+title: Ceny mieszkań i historia zmian | Kwartał Lniany
+description: Jawne ceny wszystkich mieszkań w Kwartale Lnianym: cena za metr, cena całkowita, miejsca postojowe, komórki i historia zmian. Zestawienie do pobrania w CSV i JSON.
+page: ceny
+script: ceny
+nav: ceny
+---
+<header class="page-head">
+  <div class="wrap page-head-grid">
+    <div>
+      <p class="eyebrow">Jawność cen</p>
+      <h1>Ceny wszystkich lokali</h1>
+    </div>
+    <div class="page-lead">
+      <p>Od 2025 roku deweloperzy publikują ceny ofertowe mieszkań na swoich stronach i codziennie przekazują je do serwisu dane.gov.pl. Poniżej są ceny każdego lokalu w Kwartale Lnianym, ceny miejsc postojowych i komórek oraz historia zmian od startu sprzedaży.</p>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight" aria-labelledby="zestawienie-tytul">
+  <div class="wrap">
+    <div class="prices-summary">
+      <dl class="mini-facts mini-facts--row">
+        <div><dt>Aktualizacja danych</dt><dd><time datetime="{{gen:data-date-iso}}">{{gen:data-date}}</time></dd></div>
+        <div><dt>Ostatnia zmiana cen</dt><dd>{{gen:last-change}}</dd></div>
+        <div><dt>Lokale z ceną</dt><dd>{{gen:stat-priced}} z {{gen:stat-total}}</dd></div>
+      </dl>
+      <div class="downloads">
+        <button type="button" class="button button--small" data-download="csv">Pobierz CSV</button>
+        <button type="button" class="button button--ghost button--small" data-download="json">Pobierz JSON</button>
+      </div>
+    </div>
+    <p class="notice">To przykładowe zestawienie w projekcie demonstracyjnym. Pliki CSV i JSON powstają w przeglądarce z tych samych danych co tabela i nie mają oficjalnego formatu.</p>
+
+    <div class="table-tools" data-table-tools>
+      <h2 id="zestawienie-tytul" class="block-title">Mieszkania</h2>
+      <label class="select"><span class="select-label">Budynek</span>
+        <select data-table-building aria-label="Filtruj według budynku"><option value="">oba</option><option value="A">A</option><option value="B">B</option></select>
+      </label>
+      <label class="select"><span class="select-label">Status</span>
+        <select data-table-status aria-label="Filtruj według statusu"><option value="">wszystkie</option><option value="wolne">wolne</option><option value="rezerwacja">rezerwacja</option><option value="sprzedane">sprzedane</option></select>
+      </label>
+      <p class="table-count" data-table-count aria-live="polite"></p>
+    </div>
+    <div class="table-scroll" tabindex="0" role="region" aria-labelledby="zestawienie-tytul">
+      {{gen:price-table}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" aria-label="Dodatki i zmiany cen">
+  <div class="wrap two-col">
+    <div>
+      <h2 class="block-title">Miejsca postojowe i komórki</h2>
+      <p>Miejsca i komórki sprzedajemy tylko nabywcom mieszkań. Ich cena nie zależy od budynku ani piętra.</p>
+      {{gen:extras-table}}
+    </div>
+    <div>
+      <h2 class="block-title">Historia zmian cennika</h2>
+      <p>Każda zmiana dotyczy tylko lokali, które były wtedy w ofercie. Średnia zmiana to średnia procentowa dla lokali objętych danym cennikiem.</p>
+      {{gen:price-log}}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-tytul">
+  <div class="wrap faq">
+    <h2 id="faq-tytul">Jak czytać te ceny</h2>
+    <details>
+      <summary>Od jakiej powierzchni liczona jest cena za metr?</summary>
+      <p>Od powierzchni użytkowej mieszkania, czyli sumy powierzchni pomieszczeń. Balkony, tarasy i ogródki są w cenie i nie wliczamy ich do metrażu.</p>
+    </details>
+    <details>
+      <summary>Dlaczego przy sprzedanych lokalach nie ma ceny?</summary>
+      <p>Publikujemy ceny ofertowe, czyli ceny lokali, które można kupić albo zarezerwować. Cena transakcyjna sprzedanych mieszkań jest objęta umową z nabywcą.</p>
+    </details>
+    <details>
+      <summary>Co oznacza rezerwacja?</summary>
+      <p>Klient wpłacił opłatę rezerwacyjną i ma czas do podanej daty na podpisanie umowy deweloperskiej. Jeśli jej nie podpisze, lokal wraca do oferty po tej samej cenie.</p>
+    </details>
+    <details>
+      <summary>Czy cena może się zmienić po podpisaniu umowy?</summary>
+      <p>Nie. Umowa deweloperska ustala cenę mieszkania i dodatków. Kolejne cenniki dotyczą tylko lokali, które są jeszcze w ofercie.</p>
+    </details>
+  </div>
+</section>

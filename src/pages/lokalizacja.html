@@ -1,0 +1,71 @@
+---
+title: Lokalizacja: Park Bielniki i tramwaj | Kwartał Lniany
+description: Mapa okolicy Kwartału Lnianego w Łodzi z czasami dojścia pieszo do tramwaju, szkoły, sklepów, przychodni i Parku Bielniki.
+page: lokalizacja
+script: lokalizacja
+nav: lokalizacja
+---
+<header class="page-head">
+  <div class="wrap page-head-grid">
+    <div>
+      <p class="eyebrow">Lokalizacja</p>
+      <h1>Bielniki, dawna dzielnica lnu</h1>
+    </div>
+    <p class="page-lead">Przez sto lat na łąkach nad rzeką bielono tu len z pobliskiej przędzalni. Dziś łąki są parkiem, w halach przędzalni działają sklepy i biura, a aleją Bielnikową jeździ tramwaj do centrum.</p>
+  </div>
+</header>
+
+<section class="section section--tight" aria-labelledby="mapa-tytul">
+  <div class="wrap">
+    <div class="map-head">
+      <h2 id="mapa-tytul" class="block-title">Co jest w zasięgu spaceru</h2>
+      <fieldset class="map-filters" data-map-filters>
+        <legend class="visually-hidden">Pokaż na mapie</legend>
+        {{gen:map-filters}}
+      </fieldset>
+    </div>
+    <div class="map-layout">
+      <figure class="map-figure">
+        {{gen:map}}
+        <figcaption>Okręgi pokazują 5, 10 i 15 minut spaceru od wejścia na dziedziniec. Czasy liczymy dla tempa 80 m na minutę po chodnikach. Nazwy ulic i miejsc są przykładowe.</figcaption>
+      </figure>
+      <div class="places" data-places>
+        {{gen:places}}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" aria-labelledby="dojazd-tytul">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Dojazd</p>
+        <h2 id="dojazd-tytul">Bez samochodu da się tu mieszkać</h2>
+      </div>
+      <p>Większość codziennych spraw załatwisz pieszo w promieniu kilometra. Do centrum dojedziesz tramwajem, a wzdłuż alei Bielnikowej biegnie wydzielona droga rowerowa.</p>
+    </div>
+    <ul class="commute">
+      <li><span class="commute-time">15 min</span><h3>Tramwajem do centrum</h3><p>Z przystanku Przędzalnia, kursy co 7 minut w szczycie i co 15 minut wieczorem.</p></li>
+      <li><span class="commute-time">12 min</span><h3>Rowerem do centrum</h3><p>Drogą rowerową wzdłuż alei Bielnikowej i dalej przez park nad rzeką.</p></li>
+      <li><span class="commute-time">16 min</span><h3>Pieszo do pociągu</h3><p>Przystanek kolejowy Bielniki, pociągi aglomeracyjne co pół godziny.</p></li>
+      <li><span class="commute-time">9 km</span><h3>Do obwodnicy miasta</h3><p>Wyjazd z garażu na ulicę Krosienną, dalej aleją Bielnikową na wschód.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="historia-tytul">
+  <div class="wrap story-grid">
+    <figure class="story-photo">
+      <img src="assets/img/budynek-bialy-800.webp" srcset="assets/img/budynek-bialy-800.webp 800w, assets/img/budynek-bialy-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 40vw" width="1600" height="2400" alt="Biały budynek mieszkalny wśród zieleni w ciepłym świetle" loading="lazy">
+      <figcaption class="photo-note">Zdjęcie poglądowe</figcaption>
+    </figure>
+    <div class="story-text">
+      <p class="eyebrow">Historia miejsca</p>
+      <h2 id="historia-tytul">Na placu, gdzie składowano belki lnu</h2>
+      <p>Działka Kwartału Lnianego to dawny plac składowy przędzalni. Hale po wschodniej stronie ulicy Krosiennej przeszły remont kilka lat temu i mają w parterach sklepy, piekarnię i restauracje. Na naszej działce przed budową stały blaszane magazyny z lat siedemdziesiątych, bez wartości zabytkowej.</p>
+      <p>Z przędzalni zostawiliśmy w kwartale jedną rzecz: oś widokową na komin. Widać go z dziedzińca przez przerwę między budynkami.</p>
+      <p class="notice">Historia miejsca, nazwy ulic i obiekty na mapie są wymyślone na potrzeby projektu demonstracyjnego.</p>
+    </div>
+  </div>
+</section>

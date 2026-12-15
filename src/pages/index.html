@@ -1,0 +1,141 @@
+---
+title: Mieszkania przy Parku Bielniki w Łodzi | Kwartał Lniany
+description: 88 mieszkań od 28 do 93 m² w dwóch budynkach przy Parku Bielniki w Łodzi. Dziedziniec bez samochodów, garaż podziemny, oddanie w IV kwartale 2027.
+page: home
+script: home
+nav: home
+jsonld: developer, complex
+---
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Łódź, Bielniki · oddanie IV kw. 2027</p>
+    <h1 class="hero-title">Kwartał <em>Lniany</em></h1>
+    <p class="hero-lead">Dwa sześciokondygnacyjne budynki na dawnych terenach przędzalni lnu, pomiędzy Parkiem Bielniki a aleją z tramwajem. W środku kwartału jest dziedziniec, na który nie wjeżdżają samochody.</p>
+    <div class="hero-actions">
+      <a class="button" href="mieszkania.html">Wybierz mieszkanie</a>
+      <a class="button button--ghost" href="kontakt.html#prezentacja">Umów prezentację</a>
+    </div>
+    <dl class="hero-facts">
+      <div><dt>Wolne mieszkania</dt><dd>{{gen:stat-free}} z {{gen:stat-total}}</dd></div>
+      <div><dt>Metraże</dt><dd>{{gen:stat-area}}</dd></div>
+      <div><dt>Ceny od</dt><dd>{{gen:stat-min-perm2}}</dd></div>
+      <div><dt>Do tramwaju</dt><dd>{{gen:tram-minutes}} min pieszo</dd></div>
+    </dl>
+  </div>
+  <figure class="hero-media">
+    <img src="assets/img/hero-1600.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 58vw" width="1600" height="1067" alt="Jasna elewacja budynku mieszkalnego z balkonami i ceglanym cokołem" fetchpriority="high">
+    <figcaption class="photo-note">Zdjęcie poglądowe</figcaption>
+  </figure>
+</section>
+
+<section class="section section--picker" id="wybor" aria-labelledby="wybor-tytul">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Wybór z budynku</p>
+        <h2 id="wybor-tytul">Wskaż piętro na elewacji</h2>
+      </div>
+      <p>Po najechaniu na piętro widać, ile mieszkań jest jeszcze wolnych. Kliknięcie otwiera rzut piętra w kolorach statusu, a z rzutu przejdziesz do karty mieszkania z ceną i historią zmian.</p>
+    </div>
+    {{> picker}}
+  </div>
+</section>
+
+<section class="section section--rooms" aria-labelledby="ceny-tytul">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Ceny na {{gen:data-date}}</p>
+        <h2 id="ceny-tytul">Od kawalerki do czterech pokoi</h2>
+      </div>
+      <p>Ceny rosną z piętrem i są wyższe od strony parku. Miejsce w garażu i komórkę lokatorską kupuje się osobno. Pełna lista cen z historią zmian jest na stronie <a href="ceny.html">Ceny</a>.</p>
+    </div>
+    <ul class="rooms-from">{{gen:rooms-from}}</ul>
+    <h3 class="subhead">Najtańsze wolne mieszkanie w każdej wielkości</h3>
+    <div class="card-grid card-grid--4">
+{{gen:featured}}
+    </div>
+    <p class="section-more"><a class="link-arrow" href="mieszkania.html#wyszukiwarka">Wszystkie mieszkania w wyszukiwarce</a></p>
+  </div>
+</section>
+
+<section class="section section--about" aria-labelledby="o-inwestycji-tytul">
+  <div class="wrap about-grid">
+    <div class="about-media">
+    <figure class="about-photo about-photo--tall" data-reveal>
+      <img src="assets/img/dziedziniec-800.webp" srcset="assets/img/dziedziniec-800.webp 800w, assets/img/dziedziniec-1600.webp 1600w" sizes="(max-width: 960px) 85vw, 36vw" width="1600" height="2400" alt="Zielony dziedziniec z drzewami i trawnikiem między budynkami" loading="lazy">
+      <figcaption class="photo-note">Zdjęcie poglądowe</figcaption>
+    </figure>
+    <figure class="about-photo about-photo--inset" data-reveal>
+      <img src="assets/img/balkony-800.webp" srcset="assets/img/balkony-800.webp 800w, assets/img/balkony-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 22vw" width="1600" height="1067" alt="Zaokrąglone balkony budynku wśród drzew" loading="lazy">
+      <figcaption class="photo-note">Zdjęcie poglądowe</figcaption>
+    </figure>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow">Inwestycja</p>
+      <h2 id="o-inwestycji-tytul">Cegła od ulicy, zieleń od środka</h2>
+      <p>Parter budynku A obłożyliśmy cegłą w kolorze dawnej przędzalni, która stoi po drugiej stronie ulicy Krosiennej. Wyżej jest jasny tynk, a ostatnie piętro, cofnięte o trzy metry, wykończone jest grafitową blachą na rąbek. Dzięki cofnięciu mieszkania na szczycie mają tarasy.</p>
+      <p>Samochody zostają w garażu pod dziedzińcem. Na górze rosną drzewa, jest plac zabaw i ogród deszczowy, do którego spływa woda z dachów.</p>
+      <ul class="facts-list">
+        <li><strong>{{gen:garage-total}}</strong> miejsc w garażu podziemnym, 16 z ładowarką 11 kW</li>
+        <li><strong>{{gen:storage-total}}</strong> komórki lokatorskie od ok. 3 do ok. 5 m²</li>
+        <li><strong>4</strong> lokale usługowe od strony ulicy Krosiennej</li>
+        <li><strong>2,70 m</strong> wysokości mieszkań, windy z garażu na każde piętro</li>
+      </ul>
+      <a class="link-arrow" href="inwestycja.html">Architektura, standard i części wspólne</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--location" aria-labelledby="okolica-tytul">
+  <div class="wrap location-grid">
+    <div class="location-text">
+      <p class="eyebrow">Lokalizacja</p>
+      <h2 id="okolica-tytul">Park po jednej stronie, tramwaj po drugiej</h2>
+      <p>Wejście do Parku Bielniki jest naprzeciw budynku B. Przystanek Przędzalnia na alei Bielnikowej to {{gen:tram-minutes}} minuty pieszo, a tramwaj jedzie do centrum około 15 minut.</p>
+      <ul class="nearby">{{gen:nearby}}</ul>
+      <a class="link-arrow" href="lokalizacja.html">Mapa okolicy z czasami dojścia</a>
+    </div>
+    <figure class="location-map" data-reveal>
+      {{gen:map-compact}}
+      <figcaption>Okręgi pokazują 5, 10 i 15 minut spaceru. Numery prowadzą do listy na stronie Lokalizacja.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--status" aria-label="Budowa i ceny">
+  <div class="wrap status-grid">
+    <article class="status-card">
+      <p class="eyebrow">Postęp budowy</p>
+      <h2>Oba budynki mają stan surowy</h2>
+      {{gen:progress-meter}}
+      <p>Trwa montaż okien i instalacji, a w budynku A ruszyły tynki. Postęp aktualizujemy co miesiąc, a krótkie wpisy z placu budowy publikujemy w dzienniku.</p>
+      <a class="link-arrow" href="inwestycja.html#postep">Etapy i dziennik budowy</a>
+    </article>
+    <article class="status-card status-card--dark">
+      <p class="eyebrow">Jawność cen</p>
+      <h2>Ceny wszystkich lokali są publiczne</h2>
+      <p>Publikujemy cenę za metr i cenę całkowitą każdego mieszkania, ceny miejsc postojowych i komórek oraz wszystkie zmiany od startu sprzedaży.</p>
+      <dl class="mini-facts">
+        <div><dt>Aktualizacja danych</dt><dd>{{gen:data-date}}</dd></div>
+        <div><dt>Ostatnia zmiana cen</dt><dd>{{gen:last-change}}</dd></div>
+      </dl>
+      <a class="link-arrow" href="ceny.html">Tabela cen, CSV i JSON</a>
+    </article>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="kontakt-tytul">
+  <div class="wrap cta-grid">
+    <div>
+      <p class="eyebrow">Biuro sprzedaży</p>
+      <h2 id="kontakt-tytul">Zobacz rzuty na papierze i plac budowy z bliska</h2>
+      <p>Prezentacja trwa około godziny. Pokażemy próbki materiałów z elewacji, omówimy harmonogram wpłat, a jeśli chcesz, przejdziemy na budowę w kasku.</p>
+    </div>
+    <div class="cta-side">
+      <address>ul. Przykładowa 14, 90-000 Łódź<br><a href="tel:+48420000000">+48 42 000 00 00</a></address>
+      <p>pon.–pt. 9:00–18:00, sob. 10:00–14:00</p>
+      <a class="button button--light" href="kontakt.html#prezentacja">Umów prezentację</a>
+    </div>
+  </div>
+</section>

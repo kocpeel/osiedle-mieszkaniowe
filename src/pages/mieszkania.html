@@ -1,0 +1,138 @@
+---
+title: Mieszkania na sprzedaż | Kwartał Lniany
+description: Wszystkie 88 mieszkań w Kwartale Lnianym. Wybór z elewacji i rzutów pięter, wyszukiwarka z filtrami, ulubione i porównanie do trzech mieszkań.
+page: mieszkania
+script: mieszkania
+nav: mieszkania
+jsonld: offers
+---
+<header class="page-head">
+  <div class="wrap page-head-grid">
+    <div>
+      <p class="eyebrow">Oferta · stan na {{gen:data-date}}</p>
+      <h1>Mieszkania</h1>
+    </div>
+    <p class="page-lead">{{gen:stat-free-label}} i {{gen:stat-reserved}} w rezerwacji. Wybierz piętro na elewacji albo przejdź od razu do <a href="#wyszukiwarka">wyszukiwarki</a>, gdzie możesz filtrować, zapisywać ulubione i porównać do trzech mieszkań.</p>
+  </div>
+</header>
+
+<section class="section section--picker section--tight" id="wybor" aria-labelledby="wybor-tytul">
+  <div class="wrap">
+    <h2 id="wybor-tytul" class="visually-hidden">Wybór z elewacji</h2>
+    {{> picker}}
+  </div>
+</section>
+
+<section class="section search" id="wyszukiwarka" aria-labelledby="wyszukiwarka-tytul" tabindex="-1">
+  <div class="wrap">
+    <div class="search-head">
+      <h2 id="wyszukiwarka-tytul">Wyszukiwarka</h2>
+      <button type="button" class="button button--ghost button--small filters-toggle" aria-expanded="false" aria-controls="filtry" data-filters-toggle>Filtry <span data-filters-count></span></button>
+    </div>
+    <div class="search-layout">
+      <form class="filters" id="filtry" data-filters action="mieszkania.html#wyszukiwarka" method="get" aria-label="Filtry mieszkań">
+        <fieldset class="filter">
+          <legend>Pokoje</legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="pokoje" value="1"><span>1</span></label>
+            <label class="chip"><input type="checkbox" name="pokoje" value="2"><span>2</span></label>
+            <label class="chip"><input type="checkbox" name="pokoje" value="3"><span>3</span></label>
+            <label class="chip"><input type="checkbox" name="pokoje" value="4"><span>4</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Metraż, m²</legend>
+          <div class="range">
+            <label><span class="visually-hidden">Metraż od, m²</span><input type="number" name="pow-od" min="0" max="200" step="1" inputmode="numeric" placeholder="od 28"></label>
+            <span class="range-sep" aria-hidden="true">–</span>
+            <label><span class="visually-hidden">Metraż do, m²</span><input type="number" name="pow-do" min="0" max="200" step="1" inputmode="numeric" placeholder="do 94"></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Cena, tys. zł</legend>
+          <div class="range">
+            <label><span class="visually-hidden">Cena od, w tysiącach złotych</span><input type="number" name="cena-od" min="0" max="5000" step="10" inputmode="numeric" placeholder="od 280"></label>
+            <span class="range-sep" aria-hidden="true">–</span>
+            <label><span class="visually-hidden">Cena do, w tysiącach złotych</span><input type="number" name="cena-do" min="0" max="5000" step="10" inputmode="numeric" placeholder="do 990"></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Piętro</legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="pietro" value="0"><span>P</span></label>
+            <label class="chip"><input type="checkbox" name="pietro" value="1"><span>1</span></label>
+            <label class="chip"><input type="checkbox" name="pietro" value="2"><span>2</span></label>
+            <label class="chip"><input type="checkbox" name="pietro" value="3"><span>3</span></label>
+            <label class="chip"><input type="checkbox" name="pietro" value="4"><span>4</span></label>
+            <label class="chip"><input type="checkbox" name="pietro" value="5"><span>5</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Budynek</legend>
+          <div class="chips">
+            <label class="chip chip--wide"><input type="checkbox" name="budynek" value="A"><span>A, od ulicy</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="budynek" value="B"><span>B, od parku</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Na zewnątrz</legend>
+          <div class="chips">
+            <label class="chip chip--wide"><input type="checkbox" name="przestrzen" value="balkon"><span>balkon</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="przestrzen" value="taras"><span>taras</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="przestrzen" value="ogrodek"><span>ogródek</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Okna na stronę</legend>
+          <div class="chips">
+            <label class="chip chip--wide"><input type="checkbox" name="strona" value="N"><span>północ</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="strona" value="E"><span>wschód</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="strona" value="S"><span>południe</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="strona" value="W"><span>zachód</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="filter">
+          <legend>Status</legend>
+          <div class="chips">
+            <label class="chip chip--wide"><input type="checkbox" name="status" value="wolne" checked><span>wolne</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="status" value="rezerwacja" checked><span>rezerwacja</span></label>
+            <label class="chip chip--wide"><input type="checkbox" name="status" value="sprzedane"><span>sprzedane</span></label>
+          </div>
+        </fieldset>
+        <label class="check"><input type="checkbox" name="ulubione" value="1"><span>Tylko ulubione (<span data-fav-count>0</span>)</span></label>
+        <div class="filters-actions">
+          <button type="submit" class="button button--small filters-submit">Pokaż wyniki</button>
+          <button type="button" class="text-button" data-reset>Wyczyść filtry</button>
+        </div>
+      </form>
+
+      <div class="results">
+        <div class="results-bar">
+          <p class="results-count" data-results-count aria-live="polite" aria-atomic="true">Wczytywanie mieszkań…</p>
+          <div class="results-tools">
+            <label class="select">
+              <span class="select-label">Sortuj</span>
+              <select data-sort aria-label="Sortowanie wyników">
+                <option value="polecane">najpierw wolne</option>
+                <option value="cena-rosnaco">cena: od najniższej</option>
+                <option value="cena-malejaco">cena: od najwyższej</option>
+                <option value="cena-m2-rosnaco">cena za m²: od najniższej</option>
+                <option value="metraz-rosnaco">metraż: od najmniejszego</option>
+                <option value="metraz-malejaco">metraż: od największego</option>
+                <option value="pietro-rosnaco">piętro: od najniższego</option>
+                <option value="pietro-malejaco">piętro: od najwyższego</option>
+              </select>
+            </label>
+            <div class="view-toggle" role="group" aria-label="Widok wyników">
+              <button type="button" data-view="karty" aria-pressed="true">Karty</button>
+              <button type="button" data-view="tabela" aria-pressed="false">Tabela</button>
+            </div>
+          </div>
+        </div>
+        <div class="results-list" data-results>
+          <noscript><p class="notice">Wyszukiwarka wymaga JavaScriptu. Pełną listę mieszkań z cenami znajdziesz na stronie <a href="ceny.html">Ceny</a>.</p></noscript>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

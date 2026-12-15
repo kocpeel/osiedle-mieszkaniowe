@@ -1,0 +1,18 @@
+<div class="compare-bar" data-compare-bar hidden>
+  <div class="wrap compare-bar-inner">
+    <p class="compare-bar-title">Porównanie <span data-compare-count>0 z 3</span></p>
+    <ul class="compare-bar-list" data-compare-list></ul>
+    <div class="compare-bar-actions">
+      <button type="button" class="button button--small" data-action="open-compare">Porównaj</button>
+      <button type="button" class="text-button" data-action="clear-compare">Wyczyść</button>
+    </div>
+  </div>
+</div>
+<dialog class="compare-dialog" data-compare-dialog aria-labelledby="porownanie-tytul">
+  <div class="compare-dialog-head">
+    <h2 id="porownanie-tytul">Porównanie mieszkań</h2>
+    <button type="button" class="icon-button" data-close-dialog aria-label="Zamknij porównanie"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="compare-dialog-body" data-compare-table></div>
+</dialog>
+<div class="toast" role="status" aria-live="polite" data-toast></div>

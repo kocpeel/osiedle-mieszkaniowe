@@ -1,0 +1,120 @@
+---
+title: Kontakt i prezentacja mieszkań | Kwartał Lniany
+description: Biuro sprzedaży Kwartału Lnianego w Łodzi. Godziny otwarcia, telefon, e-mail i formularz umówienia prezentacji w biurze, na budowie albo online.
+page: kontakt
+script: kontakt
+nav: kontakt
+---
+<header class="page-head">
+  <div class="wrap page-head-grid">
+    <div>
+      <p class="eyebrow">Kontakt</p>
+      <h1>Biuro sprzedaży</h1>
+    </div>
+    <p class="page-lead">Przyjdź bez umawiania w godzinach otwarcia albo zarezerwuj prezentację. Na umówione spotkanie przygotujemy wydruki rzutów i harmonogram wpłat dla mieszkań, które cię interesują.</p>
+  </div>
+</header>
+
+<section class="section section--tight" aria-label="Dane kontaktowe">
+  <div class="wrap contact-grid">
+    <div class="contact-card">
+      <h2 class="block-title">Adres</h2>
+      <address class="contact-address">ul. Przykładowa 14<br>90-000 Łódź</address>
+      <dl class="contact-list">
+        <div><dt>Telefon</dt><dd><a href="tel:+48420000000">+48 42 000 00 00</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:sprzedaz@example.com">sprzedaz@example.com</a></dd></div>
+        <div><dt>Poniedziałek–piątek</dt><dd>9:00–18:00</dd></div>
+        <div><dt>Sobota</dt><dd>10:00–14:00</dd></div>
+      </dl>
+      <p class="notice">Adres, telefon i e-mail są przykładowe. To projekt demonstracyjny.</p>
+    </div>
+    <figure class="contact-photo">
+      <img src="assets/img/salon-800.webp" srcset="assets/img/salon-800.webp 800w, assets/img/salon-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 55vw" width="1600" height="1067" alt="Słoneczny salon z wyjściem na balkon" loading="lazy">
+      <figcaption class="photo-note">Wnętrze poglądowe</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--paper" id="prezentacja" aria-labelledby="prezentacja-tytul" tabindex="-1">
+  <div class="wrap inquiry-grid">
+    <div>
+      <p class="eyebrow">Prezentacja</p>
+      <h2 id="prezentacja-tytul">Umów prezentację</h2>
+      <p>Terminy są co godzinę, od jutra do 30 dni naprzód. W soboty biuro pracuje krócej, a w niedziele jest zamknięte. Wizyta na budowie trwa dłużej, bo zaczyna się od szkolenia BHP i wydania kasków.</p>
+      <ul class="check-list">
+        <li>Wydruki rzutów w skali 1:50</li>
+        <li>Próbki cegły, tynku i blachy z elewacji</li>
+        <li>Harmonogram wpłat dla wybranego mieszkania</li>
+      </ul>
+    </div>
+    <form class="form" data-presentation novalidate>
+      <div class="form-row">
+        <div class="field">
+          <label for="p-imie">Imię i nazwisko</label>
+          <input id="p-imie" name="imie" type="text" autocomplete="name" required>
+          <p class="field-error" id="p-imie-blad"></p>
+        </div>
+        <div class="field">
+          <label for="p-telefon">Telefon</label>
+          <input id="p-telefon" name="telefon" type="tel" autocomplete="tel" data-rule="phone" required>
+          <p class="field-error" id="p-telefon-blad"></p>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="p-email">E-mail <span class="optional">(opcjonalnie)</span></label>
+          <input id="p-email" name="email" type="email" autocomplete="email">
+          <p class="field-error" id="p-email-blad"></p>
+        </div>
+        <div class="field">
+          <label for="p-mieszkanie">Mieszkanie <span class="optional">(opcjonalnie)</span></label>
+          <input id="p-mieszkanie" name="mieszkanie" type="text" placeholder="np. A-3-07" autocomplete="off" list="p-lista">
+          <datalist id="p-lista" data-unit-list></datalist>
+        </div>
+      </div>
+      <fieldset class="field field--radios">
+        <legend>Gdzie</legend>
+        <label class="radio"><input type="radio" name="forma" value="biuro" checked><span>w biurze sprzedaży</span></label>
+        <label class="radio"><input type="radio" name="forma" value="budowa"><span>na budowie</span></label>
+        <label class="radio"><input type="radio" name="forma" value="online"><span>rozmowa wideo</span></label>
+      </fieldset>
+      <div class="form-row">
+        <div class="field">
+          <label for="p-dzien">Dzień</label>
+          <input id="p-dzien" name="dzien" type="date" data-rule="date" required>
+          <p class="field-error" id="p-dzien-blad"></p>
+        </div>
+        <div class="field">
+          <label for="p-godzina">Godzina</label>
+          <select id="p-godzina" name="godzina" data-rule="time" required>
+            <option value="">najpierw wybierz dzień</option>
+          </select>
+          <p class="field-error" id="p-godzina-blad"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="p-wiadomosc">Wiadomość <span class="optional">(opcjonalnie)</span></label>
+        <textarea id="p-wiadomosc" name="wiadomosc" rows="3"></textarea>
+      </div>
+      <label class="check check--consent" for="p-zgoda"><input id="p-zgoda" name="zgoda" type="checkbox" required><span>Zgadzam się na kontakt w sprawie prezentacji. Dane służą tylko do potwierdzenia terminu.</span></label>
+      <p class="field-error" id="p-zgoda-blad"></p>
+      <button type="submit" class="button">Zarezerwuj termin</button>
+      <p class="form-note">To projekt demonstracyjny, formularz niczego nie wysyła.</p>
+    </form>
+    <div class="form-success" data-presentation-success hidden tabindex="-1"></div>
+  </div>
+</section>
+
+<section class="section" id="projekt" aria-labelledby="projekt-tytul">
+  <div class="wrap article">
+    <p class="eyebrow">O projekcie</p>
+    <h2 id="projekt-tytul">To jest strona demonstracyjna</h2>
+    <p>Kwartał Lniany, Wątek Development, mieszkania, ceny, historia cen, postęp budowy i miejsca na mapie są wymyślone. Dane mieszkań powstają w przeglądarce z jednego modułu z ustalonym ziarnem losowania, więc przy każdym wejściu są takie same. Formularze sprawdzają poprawność danych, ale niczego nie wysyłają.</p>
+    <p>Rzuty pięter, rzuty mieszkań, elewacje, plan osiedla i mapa są rysowane w SVG z tych samych danych. Na stronie nie ma map Google ani innych zewnętrznych widżetów.</p>
+    <h3>Zdjęcia</h3>
+    <p>Zdjęcia są poglądowe i nie przedstawiają tej inwestycji. Pochodzą z serwisu <a href="https://unsplash.com/">Unsplash</a> i są używane zgodnie z licencją Unsplash. Ich autorzy nie mają związku z projektem.</p>
+    <ul class="credits">{{gen:photo-credits}}</ul>
+    <h3>Czcionki</h3>
+    <p>Instrument Serif, Hanken Grotesk i IBM Plex Mono na licencji SIL Open Font License 1.1. Pliki czcionek i licencje są w katalogu <code>assets/fonts</code>.</p>
+  </div>
+</section>

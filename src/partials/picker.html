@@ -1,0 +1,19 @@
+<div class="picker" data-picker>
+  <div class="picker-tabs" role="group" aria-label="Pokaż budynek">
+    <button type="button" class="picker-tab" data-building-tab="A" aria-pressed="true">Budynek A</button>
+    <button type="button" class="picker-tab" data-building-tab="B" aria-pressed="false">Budynek B</button>
+  </div>
+  <div class="picker-stage">
+    <div class="picker-drawing">{{gen:elevation}}</div>
+    <div class="picker-tip" data-picker-tip hidden></div>
+  </div>
+  <div class="picker-legend" aria-hidden="true">
+    <span class="legend-item"><span class="swatch swatch--wolne"></span>wolne</span>
+    <span class="legend-item"><span class="swatch swatch--rezerwacja"></span>rezerwacja</span>
+    <span class="legend-item"><span class="swatch swatch--sprzedane"></span>sprzedane</span>
+  </div>
+  <div class="floor-nav">{{gen:floor-nav}}</div>
+  <div class="picker-panel" data-picker-panel tabindex="-1">
+    <p class="picker-empty">Wybierz piętro na rysunku albo przyciskiem powyżej, a pokażemy jego rzut z cenami.</p>
+  </div>
+</div>

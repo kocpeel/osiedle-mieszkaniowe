@@ -1,0 +1,57 @@
+[
+  {
+    "file": "hero",
+    "url": "https://images.unsplash.com/photo-1784853879843-f3c5aacf2569",
+    "description": "nowoczesny budynek z balkonami"
+  },
+  {
+    "file": "balkony",
+    "url": "https://images.unsplash.com/photo-1761509386107-9baefe0073f2",
+    "description": "zaokrąglone balkony wśród drzew"
+  },
+  {
+    "file": "budynek-bialy",
+    "url": "https://images.unsplash.com/photo-1782179147300-aa48cb476331",
+    "description": "biały budynek wśród zieleni"
+  },
+  {
+    "file": "salon",
+    "url": "https://images.unsplash.com/photo-1665249934445-1de680641f50",
+    "description": "słoneczny salon z wyjściem na balkon"
+  },
+  {
+    "file": "salon-jasny",
+    "url": "https://images.unsplash.com/photo-1613575831056-0acd5da8f085",
+    "description": "jasny salon z miejscem do pracy"
+  },
+  {
+    "file": "sypialnia",
+    "url": "https://images.unsplash.com/photo-1737712374342-da1db894a397",
+    "description": "sypialnia z dużym oknem"
+  },
+  {
+    "file": "lazienka",
+    "url": "https://images.unsplash.com/photo-1763485956292-7b9bed7b3c10",
+    "description": "łazienka z drewnianą szafką"
+  },
+  {
+    "file": "dziedziniec",
+    "url": "https://images.unsplash.com/photo-1767617549039-e34a5ff149e4",
+    "description": "zielony dziedziniec z drzewami"
+  },
+  {
+    "file": "lawka",
+    "url": "https://images.unsplash.com/photo-1764475528243-73854ed76177",
+    "description": "ławka wśród roślin"
+  },
+  {
+    "file": "dziedziniec-noc",
+    "url": "https://images.unsplash.com/photo-1778102779733-eb4b29d82898",
+    "description": "dziedziniec wieczorem"
+  },
+  {
+    "file": "plac-zabaw",
+    "url": "https://images.unsplash.com/photo-1764923086994-817c37593c6a",
+    "description": "plac zabaw w parku"
+  }
+]
